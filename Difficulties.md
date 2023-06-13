@@ -1,0 +1,8 @@
+When creating a new project, you'll start out with one difficulty named "Virgin". This is typically the easiest difficulty in Beat Banger. The other two are "Normal" and "Expert" which are harder. Each difficulty contains a different chart, but everything else (the animations, sounds, shutters, etc.) stays the same. With the charter, you can add up to 10 more difficulties that you can switch between. The rating and order of each chart are sorted numerically in the charter.
+# Creating a Difficulty
+To create a difficulty, select the "Project" tab in the toolbar and click on "Create New Difficulty" to open a popup. Here you would write the name of your new difficulty. Below it, the text tells you how many difficulties you have out of 11, which is the maximum.
+Once created, the timeline will be emptied and the chart will automatically change to the difficulty you've just created.
+# Deleting a Difficulty
+If you want to delete a difficulty/chart, make sure you first switch to the chart you want to delete. Then, select "Project" and click "Delete Difficulty". This will open a popup for you to confirm whether or not you really want to delete the difficulty. After that, the difficulty will be deleted. You can still recover the chart if you don't save the project afterward.
+# Renaming a Difficulty
+By selecting "Project" and clicking on "Rename Difficulty", you can rename any difficulty instead of doing it from the config file. The placeholder text changes to what the initial name is depending on the difficulty index you select via the SpinBox underneath. Once you rename the difficulty, the charter and chart will update the name of the given index.

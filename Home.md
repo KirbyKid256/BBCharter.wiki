@@ -6,14 +6,15 @@ This wiki is to explain how to use the charter. If you want to know all the func
 # Installation
 There are compiled builds for Windows, Linux, and macOS which you can find through the official BunFan Games discord or the Beat Banger Creators Discord.
 
-Windows - bbcharter.exe, bbcharter.console.exe
-Linux - bbcharter.x86_64, bbcharter.sh
-macOS - BB Charter.zip (BB Charter.app, BB Charter.command)
+* Windows - bbcharter.exe, bbcharter.console.exe
+* Linux - bbcharter.x86_64, bbcharter.sh
+* macOS - BB Charter.zip (BB Charter.app, BB Charter.command)
 
 For the macOS version, since the app is unregistered, you’ll need to do the following:
 1. Using Finder, locate the BB Charter app (not through Launchpad) to access the shortcut menu.
-2. Control-click the app icon, then choose Open from the shortcut menu.
-3. Click Open.
+2. Open the app once if you haven't already.
+3. Control-click the app, then choose Open from the shortcut menu.
+4. If you want to use the app with the console, control-click the command script and open it.
 Now you can use BB Charter like any other app.
 # Compilation
 You can also compile the builds yourself or run them directly through Godot:

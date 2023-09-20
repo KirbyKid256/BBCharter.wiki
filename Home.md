@@ -38,3 +38,4 @@ Before you use the charter, you'll need a few things:
 - A program to edit text files
 - A MP3 file of the song you want to use
 - PNG sprite sheets of the animations you'll be using in your mod
+- A WebM for the climax / end of the level

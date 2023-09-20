@@ -20,6 +20,10 @@ This tool, when selecting a note, cycles through three of the four Note Modifier
 # Modifiers
 There are four different Modifiers that a note can use at a time. Those modifiers are Normal or unmodified, Auto, Ghost, and Hidden. The Modifier Tool only cycles through the first 3, but each modifier has a different functionality.
 ## Normal
+Self-explanatory, the default for creating notes. When the note gets close enough to the center, you hit it with the key assigned to that note color. Nothing wrong with this.
 ## Auto
+Auto Notes are automatically hit by the game, and count as a Perfect hit. However, while it increases the score of the game, there's a bug where it doesn't count as an actual hit in-game.
 ## Ghost
+Ghost Notes act as regular notes with the exception that they're not calculated when determining the animation time of the current loop. However, there's a bug in the game where it only counts ONE Ghost Note. It can't skip over a chain of Ghost Notes.
 ## Hidden
+Exactly the same as a normal note, except you can't see it. That's it. Meaning you're expected to hit a note that you can't see, and if you miss it, you lose health. The only indication to tell where the note is in the chart would be based on how fast the loop plays. This modifier will not be included in the charter unless it's nerfed.

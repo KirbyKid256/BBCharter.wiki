@@ -4,9 +4,9 @@ This is a modified version of KomDog's official BB Charter that's used to make m
 
 This wiki is to explain how to use the charter. If you want to know all the functions of a Beat Banger level, be sure to check out the [Beat Banger Semi-Official Mod Guide](https://docs.google.com/document/d/1Im2zJNyVFpwrV2_12rDXBHwzJ03Wqk0SoVeHJhfXZ0M/).
 # Installation
-There are compiled builds for Windows, Linux, and macOS which you can find through the official BunFan Games discord or the Beat Banger Creators Discord.
+There are compiled builds for Windows, Linux, and macOS which you can find through the official Beat Banger or Beat Banger Creators Discord.
 
-* Windows - bbcharter.exe, bbcharter.console.exe
+* Windows - bbcharter.exe, bbcharterconsole.exe
 * Linux - bbcharter.x86_64, bbcharter.sh
 * macOS - BB Charter.zip (BB Charter.app, BB Charter.command)
 

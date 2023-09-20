@@ -6,7 +6,7 @@ This wiki is to explain how to use the charter. If you want to know all the func
 # Installation
 There are compiled builds for Windows, Linux, and macOS which you can find through the official Beat Banger or Beat Banger Creators Discord.
 
-* Windows - bbcharter.exe, bbcharterconsole.exe
+* Windows - bbcharter.exe, bbcharter.console.exe
 * Linux - bbcharter.x86_64, bbcharter.sh
 * macOS - BB Charter.zip (BB Charter.app, BB Charter.command)
 

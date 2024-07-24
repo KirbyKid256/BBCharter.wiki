@@ -1,5 +1,5 @@
 When creating a new project, you'll start out with one difficulty named "Normal". The other two that are commonly in Beat Banger levels as Easy and Hard difficulties are "Virgin" and "Expert" respectively. Each difficulty contains a different chart, but everything else (the animations, sounds, shutters, etc.) stays the same. With the charter, you can freely add and delete as many difficulties as you want, and switch between them.
-To open the Difficulty menu, press `Esc` and click on the button labeled "Difficulty Settings".
+To open the Difficulty menu, press Escape and click on the button labeled "Difficulty Settings".
 # Creating a Difficulty
 To create a difficulty, scroll to the bottom of the list of difficulties to the "Add Difficulty" button. A template difficulty will be made with the name "Normal". On the right of the list, you would write and enter the name of your new difficulty. Below the name field, you can click on a file name to set it as the difficulty icon. The file list reads only PNGs from the images folder.
 Once saving the settings, you can go to the Difficulty Select button on the right of the charter and select your new difficulty to start charting.

@@ -29,7 +29,7 @@ After this, you can do one of the following:
 # Project Setup
 Once you open the charter, you can’t actually do anything until you either create a new project or open an existing project. You can do this by either clicking the "File" tab in the menu bar or pressing Ctrl/Cmd + N for a new project, or Ctrl/Cmd + O to open a project.
 ## New Project
-Selecting "New Project" creates a project in a selected folder or re-adds any missing files if the project folder is invalid/broken. Here, you can easily create an empty folder in a directory of your choosing and it’ll automatically give you six empty config files. Unfortunately until a solution is provided, this can't copy embedded pck files into your file system.
+Selecting "New Project" creates a project in a selected folder or re-adds any missing files if the project folder is invalid/broken. Here, you can easily create an empty folder in a directory of your choosing and it’ll automatically give you six empty config files. Unfortunately until a solution is provided, this can't copy embedded audio files into your file system. So you will need to pick a song before testing your level in-game.
 ## Open Project
 Selecting "Open Project" opens an existing valid project folder of your choice. A valid project means that there aren’t any essential files missing for the game and charter, that the folder you selected is a Level folder, and that all the config files are formatted properly. If the project doesn’t open, you may need to check if you have the right directory, if any of the config files are broken first, or if there are any missing essential files like `asset.cfg`, `notes.cfg`, and `keyframes.cfg`.
 # Materials Needed
@@ -37,7 +37,7 @@ For many Beat Banger mods, there’s a common set of files and file types you ne
 Before you use the charter, you'll need a few things:
 - A program to edit text files (just in case)
 - An OGG/MP3 file of the song you want to use
-- PNG or JPG/JPEG sprite sheets of the animations you'll be using in your mod
+- PNG, JPG/JPEG, or WEBP sprite sheets of the animations you'll be using in your mod
 - An OGV for the climax / end of the level
 
 If you don't have these, copying the bin folder from Beat Banger and placing it next to the application will allow you to use FFMPEG and convert any of the formats that are not listed above.

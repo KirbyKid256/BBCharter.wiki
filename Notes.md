@@ -11,5 +11,17 @@ Auto Notes are notes that don't need to be pressed as they do it themselves. The
 Ghost Notes are notes that when pressed, delays the animation time until it reaches the next non-Ghost Note, or the next note that doesn't skip the animation. These can be set with Alt/Opt + G
 ## Hold
 Hold Notes are new notes that you need to press and hold until it reaches the end of the time. These can be set with Alt/Opt + H, and the hold note length will be the current timeline position past the initial note.
+## Bomb
+Bomb Notes don't do anything in the game and act as Auto Notes, but it's there. Best to not use that for charts right now.
 ## Voice Trigger
 Voice Triggers can be applied to any note with any modifier. They are meant to be used with an active Voice Bank, and they cycle through the different sounds in the bank after each note with the trigger is pressed.
+# Tools
+These are extra helpers to make charting easier. You can cycle through 4 tools which have different utilities, however the Pointer Tool can still be used in place of each tool. Cycle forward with left clicks and go backwards with right clicking.
+## Pointer
+Used to mass select and/or drag notes. When right clicking a note with this tool, it will give you options on what modifier to use, how long to set the hold time, or if you want to trigger a voice effect. The only option not covered by the other tools is to delete the note, and even then you can simply select it with the marquee drag and press the backspace or delete key.
+## Modifier Tool
+Used to cycle through Note Modifiers, specifically Normal/Hold, Auto, and Ghost Notes. The two way cycle method also works with this tool.
+## Hold Tool
+Can be used to drag and extend the Hold Note's tail. If no tail is visible, one can be created by click and holding on a note, then dragging it to the left. It can also be removed by dragging to the right.
+## Voice Tool
+This is an easy toggle to add the Voice Trigger to notes. Simply click on a note to toggle the trigger.
